@@ -1,0 +1,88 @@
+{
+  "paired_draws": 10000,
+  "seed": 42,
+  "QNLI": {
+    "adapted_minus_direct": {
+      "delta": 0.08684207892114026,
+      "p025": 0.052007317448327164,
+      "p975": 0.12130157817539262
+    },
+    "400_minus_direct": {
+      "delta": 0.07353588838665093,
+      "p025": 0.04438817689812274,
+      "p975": 0.1018801645537632
+    },
+    "1200_minus_400": {
+      "delta": 0.003459375373648599,
+      "p025": -0.007151516320025725,
+      "p975": 0.013937753198835851
+    },
+    "4000_minus_400": {
+      "delta": 0.013306190534489337,
+      "p025": -0.005566288624639218,
+      "p975": 0.03220528780415222
+    },
+    "transition_order": [
+      "0/5 correct",
+      "1-4/5 correct",
+      "5/5 correct"
+    ],
+    "rows400_cols1200": [
+      [
+        96,
+        20,
+        0
+      ],
+      [
+        49,
+        234,
+        87
+      ],
+      [
+        0,
+        55,
+        459
+      ]
+    ],
+    "wrong_all_11": 95,
+    "wrong_all_11_by_label": [
+      44,
+      51
+    ],
+    "direct_correct_of_wrong_all_11": 24
+  },
+  "QEvasion": {
+    "urls": 56,
+    "tfidf_minus_pair": {
+      "delta": 0.026198604642098833,
+      "p025": -0.05211622504785207,
+      "p975": 0.09441916822296176
+    },
+    "answers_with_multiple_labels": 37,
+    "rows_with_multiple_labels": 91,
+    "QE uni+bigram": {
+      "varying_groups": 5,
+      "correct": 43,
+      "long_answer_correct_by_class": [
+        7,
+        93,
+        0
+      ]
+    },
+    "QE MiniLM+pair": {
+      "varying_groups": 18,
+      "correct": 38,
+      "long_answer_correct_by_class": [
+        11,
+        70,
+        0
+      ]
+    },
+    "over128_by_length": [
+      1,
+      97,
+      152
+    ],
+    "qnli_over128": 1
+  }
+}
