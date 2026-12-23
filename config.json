@@ -1,0 +1,116 @@
+{
+  "seed": 42,
+  "environment": {
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "datasets": "5.2.0",
+    "scikit-learn": "1.10.0",
+    "matplotlib": "3.11.2",
+    "onnxruntime": "1.32.0",
+    "tokenizers": "1.0.0",
+    "pyarrow": "27.0.0"
+  },
+  "python": "3.14.0",
+  "qe": {
+    "dataset": "ailsntua/QEvasion",
+    "group": "url",
+    "training": 2801,
+    "test": 308,
+    "labels": {
+      "Clear Reply": 0,
+      "Ambivalent": 1,
+      "Clear Non-Reply": 2
+    }
+  },
+  "qnli": {
+    "dataset": "nyu-mll/glue",
+    "subset": "qnli",
+    "train": 4000,
+    "validation": 1000,
+    "balanced": true,
+    "labels": {
+      "entailment": 0,
+      "not_entailment": 1
+    }
+  },
+  "tfidf": {
+    "ngram_range": [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "min_df": 2,
+    "sublinear_tf": true,
+    "norm": "l2",
+    "lowercase": true,
+    "max_features": 35000,
+    "separator": " [SEP] "
+  },
+  "encoder": {
+    "name": "sentence-transformers/paraphrase-MiniLM-L3-v2",
+    "frozen": true,
+    "weights": "onnx/model_quint8_avx2.onnx",
+    "pooling": "masked mean + L2",
+    "device": "cpu",
+    "intra_op_threads": 6,
+    "inter_op_threads": 1,
+    "max_length_per_side": 128,
+    "batch_size": 32,
+    "hidden_size": 384,
+    "product_weight": 12,
+    "auxiliary_features": 9
+  },
+  "classifier": {
+    "name": "LogisticRegression",
+    "solver": "lbfgs",
+    "alpha": 1.0,
+    "class_weight": "balanced",
+    "max_iter": 600,
+    "tol": 0.0001
+  },
+  "setup": {
+    "QE majority": {
+      "features": 0,
+      "iterations": 0
+    },
+    "QE unigram": {
+      "features": 10895,
+      "iterations": 37
+    },
+    "QE uni+bigram": {
+      "features": 35000,
+      "iterations": 42
+    },
+    "QE MiniLM": {
+      "features": 768,
+      "iterations": 25
+    },
+    "QE MiniLM+pair": {
+      "features": 1546,
+      "iterations": 89
+    },
+    "QNLI uni+bigram": {
+      "features": 22747,
+      "iterations": 13
+    },
+    "QNLI direct": {
+      "features": 1546,
+      "iterations": 0
+    },
+    "QNLI adapted": {
+      "features": 1546,
+      "iterations": 25
+    }
+  },
+  "modules": {
+    "data": "lab_data.py",
+    "model": "models.py",
+    "figures": "plots.py",
+    "start": "main.py"
+  }
+}

@@ -1,0 +1,797 @@
+{
+  "qe_train": {
+    "n": 3448,
+    "columns": {
+      "title": {
+        "dtype": "str",
+        "count": 0,
+        "pct": 0.0
+      },
+      "date": {
+        "dtype": "str",
+        "count": 0,
+        "pct": 0.0
+      },
+      "president": {
+        "dtype": "str",
+        "count": 0,
+        "pct": 0.0
+      },
+      "url": {
+        "dtype": "str",
+        "count": 0,
+        "pct": 0.0
+      },
+      "question_order": {
+        "dtype": "int64",
+        "count": 0,
+        "pct": 0.0
+      },
+      "interview_question": {
+        "dtype": "str",
+        "count": 0,
+        "pct": 0.0
+      },
+      "interview_answer": {
+        "dtype": "str",
+        "count": 0,
+        "pct": 0.0
+      },
+      "gpt3.5_summary": {
+        "dtype": "str",
+        "count": 0,
+        "pct": 0.0
+      },
+      "gpt3.5_prediction": {
+        "dtype": "str",
+        "count": 0,
+        "pct": 0.0
+      },
+      "question": {
+        "dtype": "str",
+        "count": 0,
+        "pct": 0.0
+      },
+      "annotator_id": {
+        "dtype": "str",
+        "count": 0,
+        "pct": 0.0
+      },
+      "annotator1": {
+        "dtype": "str",
+        "count": 3448,
+        "pct": 100.0
+      },
+      "annotator2": {
+        "dtype": "str",
+        "count": 3448,
+        "pct": 100.0
+      },
+      "annotator3": {
+        "dtype": "str",
+        "count": 3448,
+        "pct": 100.0
+      },
+      "inaudible": {
+        "dtype": "bool",
+        "count": 0,
+        "pct": 0.0
+      },
+      "multiple_questions": {
+        "dtype": "bool",
+        "count": 0,
+        "pct": 0.0
+      },
+      "affirmative_questions": {
+        "dtype": "bool",
+        "count": 0,
+        "pct": 0.0
+      },
+      "index": {
+        "dtype": "int64",
+        "count": 0,
+        "pct": 0.0
+      },
+      "clarity_label": {
+        "dtype": "str",
+        "count": 0,
+        "pct": 0.0
+      },
+      "evasion_label": {
+        "dtype": "str",
+        "count": 0,
+        "pct": 0.0
+      },
+      "text_a": {
+        "dtype": "str",
+        "count": 0,
+        "pct": 0.0
+      },
+      "text_b": {
+        "dtype": "str",
+        "count": 0,
+        "pct": 0.0
+      },
+      "label": {
+        "dtype": "int64",
+        "count": 0,
+        "pct": 0.0
+      },
+      "group": {
+        "dtype": "str",
+        "count": 0,
+        "pct": 0.0
+      },
+      "row_id": {
+        "dtype": "int64",
+        "count": 0,
+        "pct": 0.0
+      }
+    },
+    "counts": {
+      "0": 1052,
+      "1": 2040,
+      "2": 356
+    },
+    "text_a": {
+      "count": 3448.0,
+      "mean": 14.462006960556845,
+      "std": 8.833190023170914,
+      "min": 1.0,
+      "25%": 8.0,
+      "50%": 12.0,
+      "75%": 19.0,
+      "95%": 30.649999999999636,
+      "max": 80.0
+    },
+    "text_b": {
+      "count": 3448.0,
+      "mean": 293.57221577726216,
+      "std": 301.5411011595326,
+      "min": 1.0,
+      "25%": 56.0,
+      "50%": 207.0,
+      "75%": 440.0,
+      "95%": 888.2999999999993,
+      "max": 2117.0
+    },
+    "duplicates": 76,
+    "president": {
+      "Donald J. Trump": 1325,
+      "Barack Obama": 1010,
+      "George W. Bush": 714,
+      "Joseph R. Biden": 399
+    },
+    "urls": 287,
+    "titles": 175,
+    "fine": {
+      "Explicit": 1052,
+      "Dodging": 706,
+      "Implicit": 488,
+      "General": 386,
+      "Deflection": 381,
+      "Declining to answer": 145,
+      "Claims ignorance": 119,
+      "Clarification": 92,
+      "Partial/half-answer": 79
+    }
+  },
+  "qe_test": {
+    "n": 308,
+    "columns": {
+      "title": {
+        "dtype": "str",
+        "count": 308,
+        "pct": 100.0
+      },
+      "date": {
+        "dtype": "str",
+        "count": 308,
+        "pct": 100.0
+      },
+      "president": {
+        "dtype": "str",
+        "count": 308,
+        "pct": 100.0
+      },
+      "url": {
+        "dtype": "str",
+        "count": 0,
+        "pct": 0.0
+      },
+      "question_order": {
+        "dtype": "int64",
+        "count": 0,
+        "pct": 0.0
+      },
+      "interview_question": {
+        "dtype": "str",
+        "count": 0,
+        "pct": 0.0
+      },
+      "interview_answer": {
+        "dtype": "str",
+        "count": 0,
+        "pct": 0.0
+      },
+      "gpt3.5_summary": {
+        "dtype": "str",
+        "count": 308,
+        "pct": 100.0
+      },
+      "gpt3.5_prediction": {
+        "dtype": "str",
+        "count": 308,
+        "pct": 100.0
+      },
+      "question": {
+        "dtype": "str",
+        "count": 0,
+        "pct": 0.0
+      },
+      "annotator_id": {
+        "dtype": "str",
+        "count": 308,
+        "pct": 100.0
+      },
+      "annotator1": {
+        "dtype": "str",
+        "count": 0,
+        "pct": 0.0
+      },
+      "annotator2": {
+        "dtype": "str",
+        "count": 0,
+        "pct": 0.0
+      },
+      "annotator3": {
+        "dtype": "str",
+        "count": 0,
+        "pct": 0.0
+      },
+      "inaudible": {
+        "dtype": "bool",
+        "count": 0,
+        "pct": 0.0
+      },
+      "multiple_questions": {
+        "dtype": "bool",
+        "count": 0,
+        "pct": 0.0
+      },
+      "affirmative_questions": {
+        "dtype": "bool",
+        "count": 0,
+        "pct": 0.0
+      },
+      "index": {
+        "dtype": "int64",
+        "count": 0,
+        "pct": 0.0
+      },
+      "clarity_label": {
+        "dtype": "str",
+        "count": 0,
+        "pct": 0.0
+      },
+      "evasion_label": {
+        "dtype": "str",
+        "count": 308,
+        "pct": 100.0
+      },
+      "text_a": {
+        "dtype": "str",
+        "count": 0,
+        "pct": 0.0
+      },
+      "text_b": {
+        "dtype": "str",
+        "count": 0,
+        "pct": 0.0
+      },
+      "label": {
+        "dtype": "int64",
+        "count": 0,
+        "pct": 0.0
+      },
+      "group": {
+        "dtype": "str",
+        "count": 0,
+        "pct": 0.0
+      },
+      "row_id": {
+        "dtype": "int64",
+        "count": 0,
+        "pct": 0.0
+      }
+    },
+    "counts": {
+      "0": 79,
+      "1": 206,
+      "2": 23
+    },
+    "text_a": {
+      "count": 308.0,
+      "mean": 15.25974025974026,
+      "std": 8.987726118391725,
+      "min": 3.0,
+      "25%": 9.0,
+      "50%": 14.0,
+      "75%": 19.0,
+      "95%": 33.0,
+      "max": 66.0
+    },
+    "text_b": {
+      "count": 308.0,
+      "mean": 326.3084415584416,
+      "std": 257.43197892289174,
+      "min": 1.0,
+      "25%": 127.75,
+      "50%": 291.5,
+      "75%": 465.5,
+      "95%": 814.0,
+      "max": 1309.0
+    },
+    "duplicates": 0,
+    "president": {},
+    "urls": 56,
+    "titles": 0,
+    "fine": {
+      "": 308
+    }
+  },
+  "audit": {
+    "shared_urls": 39,
+    "affected_test": 118,
+    "removed_url": 590,
+    "conflict_groups": 16,
+    "removed_conflicts": 16,
+    "removed_repeats": 41
+  },
+  "qe_fit": {
+    "n": 2801,
+    "columns": {
+      "title": {
+        "dtype": "str",
+        "count": 0,
+        "pct": 0.0
+      },
+      "date": {
+        "dtype": "str",
+        "count": 0,
+        "pct": 0.0
+      },
+      "president": {
+        "dtype": "str",
+        "count": 0,
+        "pct": 0.0
+      },
+      "url": {
+        "dtype": "str",
+        "count": 0,
+        "pct": 0.0
+      },
+      "question_order": {
+        "dtype": "int64",
+        "count": 0,
+        "pct": 0.0
+      },
+      "interview_question": {
+        "dtype": "str",
+        "count": 0,
+        "pct": 0.0
+      },
+      "interview_answer": {
+        "dtype": "str",
+        "count": 0,
+        "pct": 0.0
+      },
+      "gpt3.5_summary": {
+        "dtype": "str",
+        "count": 0,
+        "pct": 0.0
+      },
+      "gpt3.5_prediction": {
+        "dtype": "str",
+        "count": 0,
+        "pct": 0.0
+      },
+      "question": {
+        "dtype": "str",
+        "count": 0,
+        "pct": 0.0
+      },
+      "annotator_id": {
+        "dtype": "str",
+        "count": 0,
+        "pct": 0.0
+      },
+      "annotator1": {
+        "dtype": "str",
+        "count": 2801,
+        "pct": 100.0
+      },
+      "annotator2": {
+        "dtype": "str",
+        "count": 2801,
+        "pct": 100.0
+      },
+      "annotator3": {
+        "dtype": "str",
+        "count": 2801,
+        "pct": 100.0
+      },
+      "inaudible": {
+        "dtype": "bool",
+        "count": 0,
+        "pct": 0.0
+      },
+      "multiple_questions": {
+        "dtype": "bool",
+        "count": 0,
+        "pct": 0.0
+      },
+      "affirmative_questions": {
+        "dtype": "bool",
+        "count": 0,
+        "pct": 0.0
+      },
+      "index": {
+        "dtype": "int64",
+        "count": 0,
+        "pct": 0.0
+      },
+      "clarity_label": {
+        "dtype": "str",
+        "count": 0,
+        "pct": 0.0
+      },
+      "evasion_label": {
+        "dtype": "str",
+        "count": 0,
+        "pct": 0.0
+      },
+      "text_a": {
+        "dtype": "str",
+        "count": 0,
+        "pct": 0.0
+      },
+      "text_b": {
+        "dtype": "str",
+        "count": 0,
+        "pct": 0.0
+      },
+      "label": {
+        "dtype": "int64",
+        "count": 0,
+        "pct": 0.0
+      },
+      "group": {
+        "dtype": "str",
+        "count": 0,
+        "pct": 0.0
+      },
+      "row_id": {
+        "dtype": "int64",
+        "count": 0,
+        "pct": 0.0
+      }
+    },
+    "counts": {
+      "0": 877,
+      "1": 1649,
+      "2": 275
+    },
+    "text_a": {
+      "count": 2801.0,
+      "mean": 14.576936808282756,
+      "std": 8.925438567012009,
+      "min": 1.0,
+      "25%": 8.0,
+      "50%": 13.0,
+      "75%": 19.0,
+      "95%": 31.0,
+      "max": 80.0
+    },
+    "text_b": {
+      "count": 2801.0,
+      "mean": 299.0296322741878,
+      "std": 305.82584945200966,
+      "min": 1.0,
+      "25%": 62.0,
+      "50%": 209.0,
+      "75%": 444.0,
+      "95%": 909.0,
+      "max": 2117.0
+    },
+    "duplicates": 0
+  },
+  "qn_train_full": {
+    "n": 104743,
+    "columns": {
+      "question": {
+        "dtype": "str",
+        "count": 0,
+        "pct": 0.0
+      },
+      "sentence": {
+        "dtype": "str",
+        "count": 0,
+        "pct": 0.0
+      },
+      "label": {
+        "dtype": "int64",
+        "count": 0,
+        "pct": 0.0
+      },
+      "idx": {
+        "dtype": "int32",
+        "count": 0,
+        "pct": 0.0
+      },
+      "text_a": {
+        "dtype": "str",
+        "count": 0,
+        "pct": 0.0
+      },
+      "text_b": {
+        "dtype": "str",
+        "count": 0,
+        "pct": 0.0
+      },
+      "group": {
+        "dtype": "str",
+        "count": 0,
+        "pct": 0.0
+      },
+      "row_id": {
+        "dtype": "int32",
+        "count": 0,
+        "pct": 0.0
+      }
+    },
+    "counts": {
+      "0": 52377,
+      "1": 52366
+    },
+    "text_a": {
+      "count": 104743.0,
+      "mean": 9.931117115224884,
+      "std": 3.5449659009199275,
+      "min": 1.0,
+      "25%": 7.0,
+      "50%": 9.0,
+      "75%": 12.0,
+      "95%": 16.0,
+      "max": 40.0
+    },
+    "text_b": {
+      "count": 104743.0,
+      "mean": 26.521390450913188,
+      "std": 12.577458855420964,
+      "min": 1.0,
+      "25%": 18.0,
+      "50%": 24.0,
+      "75%": 33.0,
+      "95%": 49.0,
+      "max": 337.0
+    },
+    "duplicates": 0
+  },
+  "qn_train": {
+    "n": 4000,
+    "columns": {
+      "question": {
+        "dtype": "str",
+        "count": 0,
+        "pct": 0.0
+      },
+      "sentence": {
+        "dtype": "str",
+        "count": 0,
+        "pct": 0.0
+      },
+      "label": {
+        "dtype": "int64",
+        "count": 0,
+        "pct": 0.0
+      },
+      "idx": {
+        "dtype": "int32",
+        "count": 0,
+        "pct": 0.0
+      },
+      "text_a": {
+        "dtype": "str",
+        "count": 0,
+        "pct": 0.0
+      },
+      "text_b": {
+        "dtype": "str",
+        "count": 0,
+        "pct": 0.0
+      },
+      "group": {
+        "dtype": "str",
+        "count": 0,
+        "pct": 0.0
+      },
+      "row_id": {
+        "dtype": "int32",
+        "count": 0,
+        "pct": 0.0
+      }
+    },
+    "counts": {
+      "0": 2000,
+      "1": 2000
+    },
+    "text_a": {
+      "count": 4000.0,
+      "mean": 9.96075,
+      "std": 3.538833179533636,
+      "min": 3.0,
+      "25%": 7.0,
+      "50%": 9.0,
+      "75%": 12.0,
+      "95%": 16.049999999999727,
+      "max": 34.0
+    },
+    "text_b": {
+      "count": 4000.0,
+      "mean": 26.6305,
+      "std": 12.353020643946056,
+      "min": 2.0,
+      "25%": 18.0,
+      "50%": 25.0,
+      "75%": 33.0,
+      "95%": 48.04999999999973,
+      "max": 109.0
+    },
+    "duplicates": 0
+  },
+  "qn_test_full": {
+    "n": 5463,
+    "columns": {
+      "question": {
+        "dtype": "str",
+        "count": 0,
+        "pct": 0.0
+      },
+      "sentence": {
+        "dtype": "str",
+        "count": 0,
+        "pct": 0.0
+      },
+      "label": {
+        "dtype": "int64",
+        "count": 0,
+        "pct": 0.0
+      },
+      "idx": {
+        "dtype": "int32",
+        "count": 0,
+        "pct": 0.0
+      },
+      "text_a": {
+        "dtype": "str",
+        "count": 0,
+        "pct": 0.0
+      },
+      "text_b": {
+        "dtype": "str",
+        "count": 0,
+        "pct": 0.0
+      },
+      "group": {
+        "dtype": "str",
+        "count": 0,
+        "pct": 0.0
+      },
+      "row_id": {
+        "dtype": "int32",
+        "count": 0,
+        "pct": 0.0
+      }
+    },
+    "counts": {
+      "0": 2702,
+      "1": 2761
+    },
+    "text_a": {
+      "count": 5463.0,
+      "mean": 10.043382756727073,
+      "std": 3.6205685621246997,
+      "min": 3.0,
+      "25%": 8.0,
+      "50%": 10.0,
+      "75%": 12.0,
+      "95%": 17.0,
+      "max": 33.0
+    },
+    "text_b": {
+      "count": 5463.0,
+      "mean": 27.58813838550247,
+      "std": 13.62927385102454,
+      "min": 1.0,
+      "25%": 18.0,
+      "50%": 25.0,
+      "75%": 34.0,
+      "95%": 54.0,
+      "max": 153.0
+    },
+    "duplicates": 0
+  },
+  "qn_test": {
+    "n": 1000,
+    "columns": {
+      "question": {
+        "dtype": "str",
+        "count": 0,
+        "pct": 0.0
+      },
+      "sentence": {
+        "dtype": "str",
+        "count": 0,
+        "pct": 0.0
+      },
+      "label": {
+        "dtype": "int64",
+        "count": 0,
+        "pct": 0.0
+      },
+      "idx": {
+        "dtype": "int32",
+        "count": 0,
+        "pct": 0.0
+      },
+      "text_a": {
+        "dtype": "str",
+        "count": 0,
+        "pct": 0.0
+      },
+      "text_b": {
+        "dtype": "str",
+        "count": 0,
+        "pct": 0.0
+      },
+      "group": {
+        "dtype": "str",
+        "count": 0,
+        "pct": 0.0
+      },
+      "row_id": {
+        "dtype": "int32",
+        "count": 0,
+        "pct": 0.0
+      }
+    },
+    "counts": {
+      "0": 500,
+      "1": 500
+    },
+    "text_a": {
+      "count": 1000.0,
+      "mean": 10.152,
+      "std": 3.6786449174157085,
+      "min": 3.0,
+      "25%": 8.0,
+      "50%": 10.0,
+      "75%": 12.0,
+      "95%": 17.0,
+      "max": 29.0
+    },
+    "text_b": {
+      "count": 1000.0,
+      "mean": 27.547,
+      "std": 13.491323389749681,
+      "min": 4.0,
+      "25%": 19.0,
+      "50%": 25.0,
+      "75%": 34.0,
+      "95%": 54.0,
+      "max": 92.0
+    },
+    "duplicates": 0
+  }
+}

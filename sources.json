@@ -1,0 +1,43 @@
+{
+  "qe_train.parquet": {
+    "url": "https://huggingface.co/datasets/ailsntua/QEvasion/resolve/main/data/train-00000-of-00001.parquet",
+    "time": "2026-12-22T19:30:04+08:00",
+    "sha256": "eca7855ada118a526cc0361d745b0a55534ca35b8b604d2f9cec4257c5f9fcb3",
+    "bytes": 3898012
+  },
+  "qe_test.parquet": {
+    "url": "https://huggingface.co/datasets/ailsntua/QEvasion/resolve/main/data/test-00000-of-00001.parquet",
+    "time": "2026-12-22T19:29:44+08:00",
+    "sha256": "d1de67bd7b7ea68b7f49fcd1f468fd434bc2de3d84146c9217d36713c0546298",
+    "bytes": 258928
+  },
+  "qn_train.parquet": {
+    "url": "https://huggingface.co/datasets/nyu-mll/glue/resolve/main/qnli/train-00000-of-00001.parquet",
+    "time": "2026-12-22T19:30:24+08:00",
+    "sha256": "ebc7cb70a5bbde0b0336c3d51f31bb4df4673e908e8874b090b52169b1365c6c",
+    "bytes": 17528917
+  },
+  "qn_test.parquet": {
+    "url": "https://huggingface.co/datasets/nyu-mll/glue/resolve/main/qnli/validation-00000-of-00001.parquet",
+    "time": "2026-12-22T19:29:49+08:00",
+    "sha256": "e69311b81dc65589286091d9905a27617a90436dd215c7a59832fa8f4f336169",
+    "bytes": 872062
+  },
+  "minilm.onnx": {
+    "url": "https://huggingface.co/sentence-transformers/paraphrase-MiniLM-L3-v2/resolve/main/onnx/model_quint8_avx2.onnx",
+    "time": "2026-12-22T19:30:19+08:00",
+    "sha256": "7b411e18f5974428b388be5667cf76d57c2a52968e1d6b0153a30a8ccfb34204",
+    "bytes": 17490869
+  },
+  "tokenizer.json": {
+    "url": "https://huggingface.co/sentence-transformers/paraphrase-MiniLM-L3-v2/resolve/main/tokenizer.json",
+    "time": "2026-12-22T19:29:42+08:00",
+    "sha256": "a9576e4dadfe7f78f071a1c00ba6902cc83ec6ed7e9b590ee974950bd4d54393",
+    "bytes": 466248
+  },
+  "revision": {
+    "glue": "bcdcba79d07bc864c1c254ccfcedcce55bcc9a8c",
+    "paraphrase-MiniLM-L3-v2": "4ca70771034acceecb2e72475f72050fcdde4ddc",
+    "QEvasion": "3afc18f0b582b3cfdb927822cff57ddc6e871f9c"
+  }
+}
